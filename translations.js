@@ -141,7 +141,7 @@ const TRANSLATIONS = {
     events_tba_dates: "Dates à confirmer",
     event_page_link: "Page de l'événement ↗",
     role_label:      "Rôle",
-    concert_label:   "Solo de ténor · Concert",
+    concert_label:   "Ténor solo · Concert",
 
     /* ── RECORDINGS ── */
     recordings_title:    "Vidéos",

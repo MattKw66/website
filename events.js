@@ -91,6 +91,18 @@ const EVENTS = [
     link: 'https://www.opera-orchestre-montpellier.fr/evenements/le-baiser-de-la-fee/',
     dates: ['2026-12-22', '2026-12-23', '2026-12-27'],
   },
+    {
+    type: 'concert',
+    opera: 'Kolędy z MACV w aranżacjach Krzysztofa Herdzina',
+   composer: ' ',
+    venue: {
+      en: "Royal Castle in Warsaw",
+      fr: "Château royal de Varsovie",
+      pl: "Zamek Królewski w Warszawie",
+    },
+    link: 'https://operakameralna.pl/event/koledy-z-macv-w-aranzacjach-krzysztofa-herdzina-4/',
+    dates: ['2027-01-06'],
+  },
   {
     type: 'opera',
     role: 'Don Ottavio',
@@ -127,7 +139,8 @@ const EVENTS = [
       pl: "Opera Bałtycka · Gdańsk, Polska",
     },
     link: 'https://operabaltycka.pl/wydarzenie/czarodziejski-flet/',
-    dates: ['2027-06-11', '2027-06-13', '2027-06-15'],
+    tba: true ,
+    dates: [' '],
   },
 ];
 
