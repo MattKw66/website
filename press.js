@@ -30,6 +30,49 @@
 
 const PRODUCTIONS = [
   {
+    opera:  "Requiem in D minor, K. 626 - W.A. Mozart",
+    role:   "Tenor solo",
+    detail: { en: "Philharmonie de Paris · Dec 2026", fr: "Philharmonie de Paris · dec 2026", pl: "Philharmonie de Paris · grudzień 2026" },
+    reviews: [
+      {
+        quote: {
+          en: "Tenor Maciej Kwaśnikowski shows an exceptional feel for the vocal line.",
+          fr: "Le ténor Maciej Kwaśnikowski possède un sens de la ligne particulièrement remarquable.",
+          pl: "Tenor Maciej Kwaśnikowski dysponuje niezwykłym wyczuciem frazy.",
+        },
+        original: "Le ténor Maciej Kwaśnikowski possède un sens de la ligne particulièrement remarquable.",
+        author: "Camille Brossard-Le Tellier",
+        publication: "Classique News",
+        url: "https://www.classiquenews.com/critique-concert-paris-philharmonie-le-6-decembre-2026-mozart-requiem-40eme-symphonie-orchestre-de-chambre-de-paris-ton-koopman-direction",
+        lang: "FR",
+      },
+      {
+        quote: {
+          en: "Tenor Maciej Kwaśnikowski charms with a luminous, supple voice whose ideal placement lets it blend into the ensemble sound.",
+          fr: "Le ténor Maciej Kwaśnikowski séduit par une voix lumineuse et souple, idéalement placée pour s’intégrer au son d’ensemble.",
+          pl: "Tenor Maciej Kwaśnikowski ujmuje jasnym, elastycznym głosem, idealnie osadzonym, by wtopić się w brzmienie zespołu.",
+        },
+        original: "Le ténor Maciej Kwaśnikowski séduit par une voix lumineuse et souple, idéalement placée pour s’intégrer au son d’ensemble.",
+        author: "Frédérique Epin",
+        publication: "Ôlyrix",
+        url: "https://www.olyrix.com/articles/production/9358/requiem-mozart-philharmonie-paris-direction-koopman-orchestre-chambre-maitrise-notre-dame-chalet-fleury-residence-academie-opera-national-anthony-portelli-kwasnikowski-mathonat-6-decembre-2026-article-critique-compte-rendu",
+        lang: "FR",
+      },
+      {
+        quote: {
+          en: "Tenor Maciej Kwaśnikowski, who is making his debut at the Philharmonie [de Paris], displays […] a very lovely timbre and fine projection. His colour is more reminiscent of Bizet arias or operetta than of sacred music, without this being a drawback.",
+          fr: "Le ténor Maciej Kwaśnikowski, qui fait ici ses débuts à la Philharmonie, fait valoir [...] un très joli timbre et une belle projection.",
+          pl: "Tenor Maciej Kwaśnikowski, który debiutuje w Filharmonii [Paryskiej], może pochwalić się bardzo wdzięczną barwą i dobrze niosącym się głosem. Jego koloryt przywodzi na myśl raczej arie Bizeta czy operetkę niż muzykę sakralną, co jednak absolutnie nie przeszkadza.",
+        },
+        original: "Le ténor Maciej Kwaśnikowski, qui fait ici ses débuts à la Philharmonie, fait valoir à l'inverse un très joli timbre et une belle projection. Sa couleur évoque davantage les airs de Bizet ou l'opérette que la musique sacrée, sans que cela gêne.",
+        author: "Edouard Garnier",
+        publication: "M La Scène",
+        url: "https://mlascene-blog-theatre.fr/critiques/musique/critique-requiem-de-mozart/",
+        lang: "FR",
+      },
+    ],
+  },
+  {
     opera:  "Roméo et Juliette — Charles Gounod",
     role:   "Tybalt",
     detail: { en: "Teatro Real, Madrid · May–Jun 2026", fr: "Teatro Real, Madrid · mai–juin 2026", pl: "Teatro Real, Madrid · maj–czerwiec 2026" },
