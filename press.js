@@ -29,6 +29,85 @@
 */
 
 const PRODUCTIONS = [
+{
+    opera:  "Le Baiser de la Fée — Theodore Akimenko",
+    role:   "Rudy",
+    detail: { en: "Opéra de Montpellier · Dec 2026", fr: "Opéra de Montpellier · déc 2026", pl: "Opéra de Montpellier · grudzień 2026" },
+    reviews: [
+      {
+        quote: {
+          en: "By far the most taxing role is Rudy, taken by Maciej Kwaśnikowski, an elegant tenor who shades his dynamics between mezza voce and vigorously projected top notes [...]. His French is remarkable, and one admires, among other things, his delicate shaping of the line in the Act Two aria “Mon bonheur est perdu !”, as strings and a melancholy flute voice his sorrow after his tiff with Babette.",
+          fr: "Le rôle le plus sollicité est de très loin celui de Rudy, chanté par Maciej Kwaśnikowski, ténor élégant qui varie les nuances entre mezza voce et aigus projetés avec vigueur [...]. Sa qualité de français est remarquable et on admire entre autres la conduite délicate de son air du deuxième acte « Mon bonheur est perdu ! », les cordes et la flûte mélancolique signifiant sa tristesse après qu’il s’est chamaillé avec Babette.",
+          pl: "Zdecydowanie najbardziej wymagająca jest partia Rudy’ego, którą śpiewa Maciej Kwaśnikowski, elegancki tenor cieniujący dynamikę od mezza voce po energicznie atakowane wysokie dźwięki [...]. Jego francuski jest znakomity, a podziw budzi między innymi subtelne prowadzenie frazy w arii z drugiego aktu „Mon bonheur est perdu !”, gdzie smyczki i melancholijny flet oddają jego smutek po sprzeczce z Babette.",
+        },
+        original: "Le rôle le plus sollicité est de très loin celui de Rudy, chanté par Maciej Kwaśnikowski, ténor élégant qui varie les nuances entre mezza voce et aigus projetés avec vigueur, le grave se faisant plus discret. Sa qualité de français est remarquable et on admire entre autres la conduite délicate de son air du deuxième acte « Mon bonheur est perdu ! », les cordes et la flûte mélancolique signifiant sa tristesse après qu’il s’est chamaillé avec Babette.",
+        author: "Irma Foletti",
+        publication: "Bachtrack",
+        url: "https://bachtrack.com/fr_FR/critique-baiser-de-la-fee-vierge-des-glaciers-akimenko-karabits-pesenti-opera-comedie-montpellier-decembre-2026",
+        lang: "FR",
+      },
+       {
+        quote: {
+          en: "The casting is beyond reproach, without a single weak link. Rudy and the Queen [...] are the leading roles, masterfully acted and sung respectively by Maciej Kwaśnikowski [...] and Charlotte Bonnet [...]. Gruelling in the commitment it demands, the role of Rudy is superbly championed by the Polish tenor: the voice is healthily produced, rich in colour, valiant, at ease in every register, the expression true and natural. One believes in him, and the emotion is there. His vocal and dramatic gifts should lead him to the great roles of the repertoire.",
+          fr: "Le casting est irréprochable, sans faiblesse aucune. Rudy et la Reine [...] sont les premiers rôles, magistralement joués et chantés respectivement par Maciej Kwaśnikowski, [...] et Charlotte Bonnet [...]. Éprouvant par l’engagement qu’il sollicite, le rôle de Rudy est superbement défendu par le ténor polonais : l’émission est saine, riche en couleurs, vaillante, d’une aisance dans tous les registres et d’une expression juste, naturelle. On y croit, l’émotion est là. Ses qualités vocales et dramatiques devraient le conduire à de grands rôles du répertoire.",
+          pl: "Obsada jest bez zarzutu, nie ma w niej ani jednego słabego punktu. Rudy i Królowa [...] to partie pierwszoplanowe, po mistrzowsku zagrane i zaśpiewane odpowiednio przez Macieja Kwaśnikowskiego, [...] oraz Charlotte Bonnet [...]. Wyczerpującej przez zaangażowanie, jakiego wymaga, partii Rudy’ego polski tenor broni znakomicie: emisja jest zdrowa, bogata w barwy, dziarska, swobodna we wszystkich rejestrach, a ekspresja trafna i naturalna. Wierzy mu się, emocje są prawdziwe. Jego walory wokalne i dramatyczne powinny zaprowadzić go ku wielkim rolom repertuaru operowego.",
+        },
+        original: "Le casting est irréprochable, sans faiblesse aucune. Rudy et la Reine (ou la fée, selon les dénominations) sont les premiers rôles, magistralement joués et chantés respectivement par Maciej Kwaśnikowski, présenté comme ténor, mais dont le registre médian est le plus souvent exploité, et Charlotte Bonnet, qui accède enfin au haut de l’affiche, ce qui n’est que mérité. [...] Éprouvant par l’engagement qu’il sollicite, le rôle de Rudy est superbement défendu par le ténor polonais : l’émission est saine, riche en couleurs, vaillante, d’une aisance dans tous les registres et d’une expression juste, naturelle. On y croit, l’émotion est là. Ses qualités vocales et dramatiques devraient le conduire à de grands rôles du répertoire.",
+        author: "Yvan Beuvard",
+        publication: "Forum Opéra",
+        url: "https://www.forumopera.com/spectacle/akimenko-le-baiser-de-la-fee-montpellier/",
+        lang: "FR",
+      },
+      {
+        quote: {
+          en: "[...] Maciej Kwaśnikowski dominates the stage, embodying Rudy with a commitment matched by his sensitivity to French prosody, both enhanced by a pleasing clarity and suppleness of timbre.",
+          fr: "[...] Maciej Kwaśnikowski domine le plateau en incarnant Rudy avec un engagement égal à sa sensibilité à la prosodie française, magnifiés par une clarté et une souplesse appréciables du timbre.",
+          pl: "[...] Maciej Kwaśnikowski dominuje na scenie, wcielając się w Rudy’ego z zaangażowaniem dorównującym jego wyczuciu francuskiej prozodii, a oba te atuty dodatkowo uwydatniają godne docenienia jasność i elastyczność głosu.",
+        },
+        original: "Si la fosse est peut-être le premier personnage du Baiser de la fée, Maciej Kwaśnikowski domine le plateau en incarnant Rudy avec un engagement égal à sa sensibilité à la prosodie française, magnifiés par une clarté et une souplesse appréciables du timbre.",
+        author: "Gilles Charlassier",
+        publication: "Classicagenda",
+        url: "https://classicagenda.fr/le-baiser-de-la-fee-creation-mondiale-posthume-festive-et-engagee-a-montpellier/",
+        lang: "FR",
+      },
+        {
+        quote: {
+          en: "The vocal writing calls for a few feats of prowess, above all from Maciej Kwaśnikowski's ever-present Rudy, whose elegantly contoured line, allied to a most charming stage presence and remarkable French diction, leaves no room for reservation.",
+          fr: "L’écriture vocale enjoint à quelques performances. Surtout de la part du Rudy omniprésent de Maciej Kwašnikowski, dont le galbe élégant, allié à un jeu scénique plein de séduction et à une prononciation française remarquable, n’appelle aucune réserve.",
+          pl: "Partie wokalne wymagają nie lada wyczynów. Zwłaszcza od wszechobecnego Rudy’ego w osobie Macieja Kwaśnikowskiego, którego elegancko kształtowana fraza, w połączeniu z pełną uroku grą sceniczną i znakomitą francuską wymową, nie budzi żadnych zastrzeżeń.",
+        },
+        original: "L’écriture vocale enjoint à quelques performances. Surtout de la part du Rudy omniprésent de Maciej Kwašnikowski, dont le galbe élégant, allié à un jeu scénique plein de séduction et à une prononciation française remarquable, n’appelle aucune réserve.",
+        author: "Jean-Luc Clairet",
+        publication: "ResMusica",
+        url: "https://www.resmusica.com/2026/12/29/creation-mondiale-et-originale-a-montpellier-le-baiser-de-la-fee-de-theodore-akimenko/",
+        lang: "FR",
+      },
+       {
+        quote: {
+          en: "Maciej Kwaśnikowski (Rudy) is the pillar of the evening.The Polish tenor, bright and flexible of timbre, chisels the French with surprising finesse and sustains an unbroken dramatic tension through the arc that takes Rudy from self-assurance to collapse.",
+          fr: "Maciej Kwaśnikowski (Rudy) est le pilier de la soirée. Le ténor polonais, au timbre clair et souple, cisèle le français avec une finesse surprenante et maintient une tension dramatique continue dans l’arc qui mène Rudy de l’assurance à l’effondrement.",
+          pl: "Maciej Kwaśnikowski (Rudy) jest filarem wieczoru. Polski tenor, obdarzony jasną barwą i elastycznym głosem, cyzeluje francuszczyznę z zaskakującą finezją i utrzymuje nieprzerwane napięcie dramatyczne w całym łuku, który prowadzi Rudy’ego od pewności siebie do załamania.",
+        },
+        original: "Maciej Kwaśnikowski (Rudy) es el pilar de la velada. El tenor polaco, de timbre claro y flexible, cincela el francés con una finura sorprendente, y mantiene una tensión dramática continua en el arco que lleva a Rudy de la seguridad al derrumbe.",
+        author: "Emmanuel Andrieu",
+        publication: "Scherzo",
+        url: "https://scherzo.es/montpellier-renace-una-obra-ucraniana-olvidada-le-baiser-de-la-fee-de-theodore-akimenko/",
+        lang: "ES",
+      },
+          {
+        quote: {
+          en: "In the role of Rudy, Polish tenor Maciej Kwaśnikowski wins us over with magnificent stagecraft and a supple, harmonious, clear timbre, perfectly suited to this sensitive and impetuous character. His French diction, including in the spoken prologue, is impeccable. [...]",
+          fr: "Dans le rôle de Rudy, le ténor polonais Maciej Kwaśnikowski convainc par un magnifique jeu de scène et un timbre souple, harmonieux et clair, parfaitement adapté à ce personnage sensible et bouillonnant.  Sa diction en français, y compris dans le prologue parlé, est irréprochable. [...]",
+          pl: "W roli Rudy’ego polski tenor Maciej Kwaśnikowski przekonuje wspaniałą grą sceniczną oraz elastycznym, harmonijnym głosem o jasnej barwie, doskonale pasującym do tej wrażliwej i kipiącej emocjami postaci. Jego francuska dykcja, również w mówionym prologu, jest nienaganna. [...]",
+        },
+        original: "Dans le rôle de Rudy, le ténor polonais Maciej Kwaśnikowski convainc par un magnifique jeu de scène et un timbre souple, harmonieux et clair, parfaitement adapté à ce personnage sensible et bouillonnant.  Sa diction en français, y compris dans le prologue parlé, est irréprochable. Garçon-soprano dès l’âge de neuf ans, lauréat de l’Académie de l’Opéra national de Paris et du prestigieux programme Lindemann au Metropolitan Opera, Maciej Kwaśnikowski partage un point commun avec la présidente mexicaine Claudia Sheinbaum : « pendant son temps libre », il a aussi décroché un diplôme d’ingénierie physique à l’université de Poznań.",
+        author: "Hannah Starman",
+        publication: "cult.news",
+        url: "https://cult.news/actualites/a-lopera-de-montpellier-la-montagne-reprend-ses-droits-dans-le-baiser-de-la-fee/",
+        lang: "FR",
+      },
+    ],
+  },
   {
     opera:  "Requiem in D minor, K. 626 - W.A. Mozart",
     role:   "Tenor solo",
@@ -60,9 +139,9 @@ const PRODUCTIONS = [
       },
       {
         quote: {
-          en: "Tenor Maciej Kwaśnikowski, who is making his debut at the Philharmonie [de Paris], displays […] a very lovely timbre and fine projection. His colour is more reminiscent of Bizet arias or operetta than of sacred music, without this being a drawback.",
+          en: "Tenor Maciej Kwaśnikowski, who is making his debut at the Philharmonie [de Paris], displays […] a very lovely timbre and fine projection. ",
           fr: "Le ténor Maciej Kwaśnikowski, qui fait ici ses débuts à la Philharmonie, fait valoir [...] un très joli timbre et une belle projection.",
-          pl: "Tenor Maciej Kwaśnikowski, który debiutuje w Filharmonii [Paryskiej], może pochwalić się bardzo wdzięczną barwą i dobrze niosącym się głosem. Jego koloryt przywodzi na myśl raczej arie Bizeta czy operetkę niż muzykę sakralną, co jednak absolutnie nie przeszkadza.",
+          pl: "Tenor Maciej Kwaśnikowski, który debiutuje w Filharmonii [Paryskiej], może pochwalić się bardzo wdzięczną barwą i dobrze niosącym się głosem.",
         },
         original: "Le ténor Maciej Kwaśnikowski, qui fait ici ses débuts à la Philharmonie, fait valoir à l'inverse un très joli timbre et une belle projection. Sa couleur évoque davantage les airs de Bizet ou l'opérette que la musique sacrée, sans que cela gêne.",
         author: "Edouard Garnier",
